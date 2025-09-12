@@ -54,7 +54,7 @@ export class ReminderMamaComponent implements OnInit, OnDestroy {
     this.lastSpruch = spruch;
     this.trinkSpruch = spruch;
 
-    const audio = new Audio('assets/trink.mp3');
+    const audio = new Audio('assets/trink.wav');
     audio.play().catch(() => {});
 
     // Automatisch nach 30 Sekunden ausblenden
