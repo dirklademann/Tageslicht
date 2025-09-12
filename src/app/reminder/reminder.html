@@ -1,0 +1,3 @@
+<div *ngIf="nextEvent" class="reminder-box">
+  <strong>Hinweis:</strong> Du hast heute einen Termin um {{ nextEvent.start | date: 'HH:mm' }} – {{ nextEvent.summary }}
+</div>

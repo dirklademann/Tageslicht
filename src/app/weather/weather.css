@@ -1,0 +1,20 @@
+.weather-row {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.weather-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.4rem;
+  color: #333;
+}
+
+.weather-item img {
+  width: 24px;
+  height: 24px;
+}

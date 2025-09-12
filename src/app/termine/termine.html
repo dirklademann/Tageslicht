@@ -1,0 +1,24 @@
+<div class="termine-box">
+  <h2>Termine heute</h2>
+  <ul *ngIf="heuteEvents.length > 0; else keineHeute">
+    <li *ngFor="let event of heuteEvents">
+      <strong>{{ event.start | date: 'HH:mm' }}</strong> – {{ event.summary }}
+    </li>
+  </ul>
+  <ng-template #keineHeute>
+    <p>Keine Termine heute.</p>
+  </ng-template>
+
+  <h2>Termine morgen</h2>
+  <ul *ngIf="morgenEvents.length > 0">
+    <li *ngFor="let event of morgenEvents">
+      <strong>{{ event.start | date: 'HH:mm' }}</strong> – {{ event.summary }}
+    </li>
+  </ul>
+</div>
+
+
+<div class="button-wrapper" *ngIf="!angemeldet">
+  <button (click)="verbinden.emit()">Google Kalender verbinden</button>
+</div>
+

@@ -1,0 +1,161 @@
+.full-screen {
+  height: 100vh;
+  width: 100vw;
+  box-sizing: border-box;
+  padding: 2em;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  transition: background-color 0.3s ease;
+  font-family: sans-serif;
+  color: #222;
+}
+
+.wetter-zeile {
+  width: 100%;
+  text-align: left;
+  margin-top: auto;
+}
+
+.datum-zeile {
+  font-size: 2.2em;         /* Größer für das Datum */
+  font-weight: 600;         /* Etwas kräftiger */
+  text-align: center;
+  margin-bottom: 0.5em;
+  color: #3bada4;
+  letter-spacing: 0.5px;
+}
+
+.zeit-box {
+  font-size: 1.4em;         /* Etwas kleiner für die Uhrzeit */
+  font-weight: 400;
+  text-align: center;
+  color: #3bada4;
+  margin-bottom: 2em;
+}
+
+
+.termine-box {
+  width: 100%;
+  max-width: 700px;
+  text-align: center;
+  color: #09c6e7;
+}
+
+.termine-box h2 {
+  font-size: 1.2em;
+  margin-top: 1em;
+
+}
+
+.termine-box ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.termine-box li {
+  list-style: none;
+  padding-left: 0;
+}
+.termine-box li::marker {
+  content: '';
+  display: none;
+}
+
+
+.button-wrapper {
+  margin-top: 2em;
+  text-align: center;
+}
+
+.button-wrapper button {
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  background-color: #4285f4;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.button-wrapper button:hover {
+  background-color: #357ae8;
+}
+
+.reminder-box {
+  background-color: #fff3cd;
+  border: 1px solid #ffeeba;
+  padding: 1em;
+  border-radius: 8px;
+  color: #856404;
+  text-align: center;
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.trink-box {
+  background-color: #fffbe6;               /* Sanftes Gelb, freundlich */
+  border: 1px solid #ffe8a1;               /* Heller Rahmen */
+  padding: 1em;
+  border-radius: 12px;
+  color: #8a6d3b;                          /* Warmes Braun für Text */
+  font-size: 1.2rem;
+  text-align: center;
+  margin: 1.5em auto;
+  max-width: 600px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  animation: trinkPulse 1.2s ease-in-out;
+  transition: opacity 0.3s ease;
+}
+
+.trink-close {
+  display: inline-block;
+  margin-top: 0.8em;
+  background-color: transparent;
+  border: none;
+  color: #8a6d3b;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.trink-close:hover {
+  text-decoration: underline;
+}
+
+@keyframes trinkPulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+  100% { transform: scale(1); }
+}
+
+
+
+/* Wetterabhängige Hintergründe */
+.morning-sunny,
+.midday-sunny,
+.afternoon-sunny {
+  background-color: #fffbe6;
+}
+
+.evening-sunny,
+.night-sunny {
+  background-color: #ffe4b5;
+}
+
+.morning-cloudy,
+.afternoon-cloudy {
+  background-color: #e0e0e0;
+}
+
+.night-rain,
+.afternoon-rain {
+  background-color: #d0e6f7;
+}
+
+.night-snow,
+.afternoon-snow {
+  background-color: #f0f8ff;
+}
